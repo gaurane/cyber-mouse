@@ -1,0 +1,9 @@
+opencv-python>=4.8.0
+mediapipe>=0.10.14
+PyAutoGUI>=0.9.54
+pynput>=1.7.6
+PyQt5>=5.15.10
+numpy>=1.24.0
+scipy>=1.11.0
+# macOS: AppKit and Quartz come via pyobjc (system or: pip install pyobjc)
+# pyobjc-framework-Quartz is usually pre-installed on macOS Python
